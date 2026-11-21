@@ -27,7 +27,7 @@ The most important part of the data config is the faction config. This controls 
 | gainRep | If true, a player can gain or lose reputation with this faction. | Bool |
 | associatedTrader | If set and the player enabled trader reputation, the provided trader's reputation will be set to the faction's. | MongoID |
 | modSupport | The mod GUID and the faction that replaces this one if the mod isn't present. | String and String |
-| factionAttitude | The table of attitudes against other factions, -1 (Hostile), 0 (Neutral), 1 (Friendly). | Dictionary String to Int |
+| factionAttitude | The table of attitudes against other factions: -1 (Hostile), 0 (Neutral), and 1 (Friendly). | Dictionary String to Int |
 
 
 # Default Territories
