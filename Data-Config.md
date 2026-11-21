@@ -30,7 +30,6 @@ The most important part of the data config is the faction config. This controls 
 | factionAttitude | The table of attitudes against other factions, -1 (Hostile), 0 (Neutral), 1 (Friendly). | Dictionary String to Int |
 
 
-***
 # Default Territories
 A table of location names (internal not official) that determines the starting location of all factions and other info.
 
@@ -41,21 +40,17 @@ A table of location names (internal not official) that determines the starting l
 | modLockGuid | A GUID for a mod that when present, the location will be unlocked | String (Null to deactivate) |
 
 
-***
 # Location Names
 A list of location names that will be simulated and recognized by the mod.
 
 
-***
 # Duplicate Locations
 A table of duplicate map names to their corresponding map name that will have the listed duplicate locations use and alter the data of the original map.
 
 
-***
 # Reputation Presets
 A list of presets (faction selection) for the player to select at the start of the mod which will give the listed reputation for each faction for BEAR, USEC, and SCAV profiles.
 
 
-***
 # Saved Quest Rewards
 The numeric enum ids for faction rewards that result in the mod saving them which blocks the reward of that type from being redeemed twice.
